@@ -1,0 +1,15 @@
+
+{
+  "appId": "com.divinephoenix.repairmate",
+  "appName": "RepairMate",
+  "backgroundColor": "#0b1020",
+  "webDir": "dist",
+  "server": {
+    "url": "https://repair-mate-six.vercel.app",
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
