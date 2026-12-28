@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@capgo/capacitor-social-login": "^9.0.3"
+  }
+}
